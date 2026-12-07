@@ -16,3 +16,8 @@ const products = [
 ];
 
 // your code
+const productInStock = products.filter((p) => p.inStock === true && p.price < 20).map((p)=>p.name);
+console.log(productInStock);
+
+// const productInStock = products.filter((p) => p.inStock && p.price < 20).map((p)=>p.name);
+//if we use {} we must ues return 

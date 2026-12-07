@@ -15,3 +15,9 @@ const users = [
 ];
 
 // your code
+const newName  = users.map((u) => `${u.name} (${u.age})`)
+console.log(newName);
+
+
+// console.log(users.map(({name , age }) => `${name} (${age})`));
+

@@ -17,3 +17,8 @@ const products = [
 ];
 
 // your code
+const topThree = products.slice().sort((a,b)=> b.price - a.price).slice(0,3).map((p)=> p.name);
+console.log(topThree);
+
+// const topT = [...products].slice().sort((a,b)=> b.price - a.price).slice(0,3).map((p)=> p.name);
+// console.log(topT);

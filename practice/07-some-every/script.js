@@ -16,3 +16,8 @@ const users = [
 ];
 
 // your code
+const userAgeUnder = users.some((u => u.age < 18 ));
+console.log(userAgeUnder);
+console.log(users.every((u => u.city === 'Muscat')));
+
+// console.log(users.every(({age}) => age > 18 ));

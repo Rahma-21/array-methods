@@ -16,3 +16,6 @@ const products = [
 ];
 
 // your code
+const price = products.map((p) => `${p.price + 2 } OMR`);
+console.log(price);
+console.log(products[0].price);

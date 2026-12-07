@@ -15,3 +15,10 @@ const cart = [
 ];
 
 // your code
+const cartCost = cart.filter((c) => c.inStock).reduce((sum, prices)=> sum + (prices.price * prices.quantity),0);
+console.log(cartCost);
+
+// const cartCost = cart.filter((c) => c.inStock).reduce((sum, prices)=> {
+  
+//   return sum + prices.price * prices.quantity;
+// },0);

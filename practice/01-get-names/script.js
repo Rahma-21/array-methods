@@ -14,3 +14,8 @@ const products = [
 ];
 
 // your code
+const names = products.map((n) => n.name);
+console.log(names);
+
+// حل اخر
+// console.log(products.map(({name})=> name));

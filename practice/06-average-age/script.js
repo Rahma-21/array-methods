@@ -15,3 +15,5 @@ const users = [
 ];
 
 // your code
+const avg = users.reduce((sum, ages) => sum + ages.age ,0) / users.length;
+console.log(avg)
